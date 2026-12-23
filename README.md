@@ -10,6 +10,22 @@
 MUGEN OS is an AI-powered enterprise security and productivity suite designed to bring cybersecurity monitoring, data analytics, and team productivity management together in one unified platform.
 
 The product focuses on providing organisations with a centralised interface to monitor security threats, analyse critical information, manage tasks, and maintain secure access.
+## Project Screenshots
+
+### 01. Main Dashboard
+![Main Dashboard](dashboard.png)
+
+### 02. Cybersecurity Overview
+![Cybersecurity Overview](cybersecurity%20overview%20dashboard.png)
+
+### 03. Analytics & Insights Dashboard
+![Analytics Dashboard](Analytics%20and%20insights%20dashboard.png)
+
+### 04. Task & Team Management
+![Task Management](Task%20and%20Team%20Management%20dashboard.png)
+
+### 05. Notifications
+![Notifications](notification.png)
 
 ## Project Modules
 
